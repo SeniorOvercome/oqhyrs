@@ -1,0 +1,7 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Ra–Th–K Quantitative 1"
+  short_description: "Soil HPGe Ra-Th-K analysis and traceable reports"
+  default_prompt: "Use $ra-th-k-quantitative-1 to analyze soil HPGe gamma spectra and export traceable Ra-Th-K results."
+policy:
+  allow_implicit_invocation: true
